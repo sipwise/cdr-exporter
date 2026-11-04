@@ -498,6 +498,8 @@ sub build_query {
             ";host=".confval('DBHOST'),
             confval('DBUSER'), confval('DBPASS'))
             or die("failed to connect to db: " . $DBI::errstr . "\n");
+        $dbh->do("SET SESSION innodb_snapshot_isolation = 0")
+            or die("failed to disable snapshot isolation: " . $dbh->errstr . "\n");
         $dbh->{AutoCommit} = 0;
     }
 
