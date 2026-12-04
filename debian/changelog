@@ -1,3 +1,10 @@
+ngcp-cdr-exporter (26.1.1.2+0~mr26.1.1.2) unstable; urgency=medium
+
+  [ Rene Krenn ]
+  * [dc80e09] MT#66539 disable innodb_snapshot_isolation for exporter DB session
+
+ -- Sipwise Jenkins Builder <jenkins@sipwise.com>  Fri, 04 Dec 2026 11:46:54 +0100
+
 ngcp-cdr-exporter (26.1.1.1+0~mr26.1.1.1) unstable; urgency=medium
 
   * New release.
